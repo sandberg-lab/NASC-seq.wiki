@@ -1,0 +1,2 @@
+The NASC-seq protocol is made available via [protocols.io](https://dx.doi.org/10.17504/protocols.io.whtfb6n).
+For problems and questions regarding NASC-seq library preparation, please use the comment and question functions on protocols.io.

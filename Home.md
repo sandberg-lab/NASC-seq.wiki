@@ -6,7 +6,7 @@ An example of basic usage of the NASC-seq data processing pipeline is shown belo
 
 [[NASC-seq experimental overview|experimental-overview]]
 
-[[NASC-seq protocol|NASC-seq protocol]]
+[[NASC-seq experimental protocol|NASC-seq experimental protocol]]
 
 [[Installation|Installation]]
 

@@ -4,8 +4,6 @@ This wiki explains the basics of the NASC-seq data processing pipeline.
 
 An example of basic usage of the NASC-seq data processing pipeline is shown below. For more details see one of the following topics:
 
-[[NASC-seq experimental overview|experimental-overview]]
-
 [[NASC-seq experimental protocol|NASC-seq experimental protocol]]
 
 [[Installation|Installation]]

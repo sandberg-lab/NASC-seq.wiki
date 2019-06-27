@@ -8,7 +8,7 @@ An example of basic usage of the NASC-seq data processing pipeline is shown belo
 
 [[Installation|Installation]]
 
-[[NASC-seq data analysis in the cloud|NASC seq Amazon Machine Image]]
+[[NASC-seq data analysis with Amazon Web Services|NASC seq Amazon Machine Image]]
 
 [[NASC-seq pipeline required file structures|Directory structure]]
 
